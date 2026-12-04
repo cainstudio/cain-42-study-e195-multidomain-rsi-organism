@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e195-multidomain-rsi-organism-2026-11-24",
+  "seal": "OMEGA-000000145",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T17:28:18Z",
+  "sealed_merkle_root": "8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+  "root_matches": true,
+  "study_verdict": "MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED"
+ }
+]

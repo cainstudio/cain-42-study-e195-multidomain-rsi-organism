@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e195-multidomain-rsi-organism-2026-11-24": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e195-multidomain-rsi-organism-2026-11-24/",
+   "decision_id": "fd_1e11a8ec20b94413b45c357c",
+   "ip_flagged": 0,
+   "merkle_root": "8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+   "seal_label": "OMEGA-000000145",
+   "seal_number": 145,
+   "sealed_at": "2026-11-24T17:28:18Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e195_offline.py: exit 0 \u00b7 E195 OFFLINE VERIFIER: 23/23 checks PASS"
+  }
+ }
+}
